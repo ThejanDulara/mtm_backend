@@ -47,6 +47,7 @@ def create_app():
             "https://www.mediafactorylk.agency",
             "https://copt.mediafactorylk.agency",
             "https://opt.mediafactorylk.agency",
+            "https://optr.mediafactorylk.agency",
             "https://tmrp.mediafactorylk.agency",
             "https://mo.mediafactorylk.agency",
             "https://mmmr.mediafactorylk.agency",
